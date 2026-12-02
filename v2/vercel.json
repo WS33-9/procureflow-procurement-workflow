@@ -1,6 +1,6 @@
 {
   "framework": null,
-  "outputDirectory": ".",
+  "outputDirectory": "dist",
   "headers": [
     {
       "source": "/(.*)",
@@ -19,5 +19,6 @@
         }
       ]
     }
-  ]
+  ],
+  "buildCommand": "node build.cjs"
 }
