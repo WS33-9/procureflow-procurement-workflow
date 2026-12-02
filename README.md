@@ -4,7 +4,47 @@
 
 An independently developed, fictional enterprise SaaS implementation case exploring how organizations can coordinate procurement requests, collect supporting information, establish ownership, and identify work requiring attention.
 
-[Explore the V2 application](https://procureflow-procurement-workflow-v2.vercel.app/) · [Technical documentation](v2/README.md) · [Original implementation case](archive/v1/docs/01_project_brief.md)
+[Explore the live application](https://procureflow-procurement-workflow-v2.vercel.app/) · [Technical documentation](v2/README.md) · [Original implementation case](archive/v1/docs/01_project_brief.md)
+
+## Product showcase
+
+Screenshots of the live V2 browser demo, using fictional sample scenarios and illustrative rules.
+
+### Officer workspace
+
+Searchable request queue with ownership, checklist readiness and next actions.
+
+![Officer workspace](assets/officer-workspace.png)
+
+### Client portal
+
+Purchase request intake with dynamically generated requirements.
+
+![Client portal](assets/client-portal.png)
+
+### Request detail
+
+Requirements checklist, lifecycle status, assignment and follow-up.
+
+![Request detail](assets/request-detail.png)
+
+### Management reporting
+
+Workload distribution, lifecycle metrics and intervention queue.
+
+![Management reporting](assets/management-reporting.png)
+
+### Supporting document review
+
+Local rule-based extraction with source excerpts and successful value comparison.
+
+![Supporting document review](assets/document-review.png)
+
+### Configurable rules
+
+Illustrative category-specific requirements and review thresholds.
+
+![Configurable rules](assets/rule-settings.png)
 
 ## Business problem
 
@@ -12,7 +52,7 @@ Procurement requests often move across teams, communication channels and systems
 
 ProcureFlow explores a shared workflow layer that helps users understand who owns a request, what information is outstanding, what needs to happen next, and where intervention is required.
 
-## Product
+## Product capabilities
 
 | Workspace | Capabilities |
 | --- | --- |
@@ -21,7 +61,7 @@ ProcureFlow explores a shared workflow layer that helps users understand who own
 | Management | Review workload, lifecycle distribution, missing requirements and overdue follow-ups. |
 | Rule settings | Configure category-specific requirements and review thresholds for future requests. |
 
-The public browser demo uses synthetic examples and requires no application account. Role switching demonstrates different user perspectives; it is not production role-based authorization.
+The browser demo uses synthetic examples and requires no application account. Role switching demonstrates different user perspectives; it is not production role-based authorization.
 
 ## Try the workflow
 
@@ -50,7 +90,7 @@ V2 uses responsive HTML, CSS and JavaScript, with a browser-local demonstration 
 
 Document review currently uses local text pattern matching, not generative AI, OCR or persistent document storage. Configuration is browser-local. Activity history is application data rather than a tamper-proof audit log.
 
-The repository also retains the original Python, Streamlit and DuckDB prototype and its implementation materials as V1. Those materials cover discovery, process mapping, scope, data and integration considerations, security, UAT, training and go-live readiness. They describe the original iteration and should not be interpreted as features implemented in V2.
+The repository retains the original Python, Streamlit and DuckDB prototype and its implementation materials in the V1 archive. These materials cover discovery, process mapping, scope, data and integration considerations, security, UAT, training and go-live readiness. They describe the original iteration and should not be interpreted as features implemented in V2.
 
 ## Repository guide
 
@@ -59,12 +99,12 @@ The repository also retains the original Python, Streamlit and DuckDB prototype 
 | [v2/](v2/) | Current application, deployment configuration and technical guide |
 | [v2/database/setup.sql](v2/database/setup.sql) | PostgreSQL schema and access policies |
 | [v2/test.cjs](v2/test.cjs) | Targeted regression checks |
-| [archive/v1/docs/](archive/v1/docs/) | Original implementation case and design documentation (V1) |
-| [archive/v1/assets/](archive/v1/assets/) | Original prototype visual assets (V1) |
+| [assets/](assets/) | Current V2 screenshots |
+| [archive/v1/](archive/v1/) | Original Streamlit prototype and implementation materials |
 
 ## Verification status
 
-The V2 deployment has reported success. Targeted requirements, lifecycle and document-review logic checks have passed during development. Full browser testing, cloud persistence and access-isolation testing, and final visual and confidentiality review remain pending.
+The V2 deployment has reported success. Sixteen targeted requirements, lifecycle and document-review assertions have passed and are integrated into the deployment build. Screenshots demonstrate selected browser views; they do not establish full end-to-end browser testing or cloud persistence and access isolation. Historical binary files and live database contents have not been independently audited in full.
 
 Run the V2 regression checks with `node v2/test.cjs`. For deployment instructions, see [V2 technical documentation](v2/README.md).
 
@@ -72,4 +112,4 @@ Run the V2 regression checks with `node v2/test.cjs`. For deployment instruction
 
 ProcureFlow is independently developed for learning and portfolio purposes. The intended demonstration datasets, organizations, users, scenarios and documents are fictional. Do not enter personal information, confidential information or employer materials. The project does not claim affiliation, endorsement, real client validation, production adoption or measured business outcomes.
 
-The original Streamlit prototype is archived in [archive/v1/](archive/v1/). Vercel is the primary demonstration platform.
+The original Streamlit prototype is archived; Vercel is the current demonstration platform.
