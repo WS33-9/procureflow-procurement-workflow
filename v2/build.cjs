@@ -1,3 +1,4 @@
+require('./test.cjs');
 const fs = require('node:fs');
 const vm = require('node:vm');
 const html = fs.readFileSync('index.html','utf8');
