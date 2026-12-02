@@ -4,7 +4,7 @@
 
 An independently developed, fictional enterprise SaaS implementation case exploring how organizations can coordinate procurement requests, collect supporting information, establish ownership, and identify work requiring attention.
 
-[Explore the V2 application](https://procureflow-procurement-workflow-v2.vercel.app/) · [Technical documentation](v2/README.md) · [Original implementation case](docs/01_project_brief.md)
+[Explore the V2 application](https://procureflow-procurement-workflow-v2.vercel.app/) · [Technical documentation](v2/README.md) · [Original implementation case](archive/v1/docs/01_project_brief.md)
 
 ## Business problem
 
@@ -59,8 +59,8 @@ The repository also retains the original Python, Streamlit and DuckDB prototype 
 | [v2/](v2/) | Current application, deployment configuration and technical guide |
 | [v2/database/setup.sql](v2/database/setup.sql) | PostgreSQL schema and access policies |
 | [v2/test.cjs](v2/test.cjs) | Targeted regression checks |
-| [docs/](docs/) | Original implementation case and design documentation (V1) |
-| [assets/](assets/) | Original prototype visual assets (V1) |
+| [archive/v1/docs/](archive/v1/docs/) | Original implementation case and design documentation (V1) |
+| [archive/v1/assets/](archive/v1/assets/) | Original prototype visual assets (V1) |
 
 ## Verification status
 
@@ -72,4 +72,4 @@ Run the V2 regression checks with `node v2/test.cjs`. For deployment instruction
 
 ProcureFlow is independently developed for learning and portfolio purposes. The intended demonstration datasets, organizations, users, scenarios and documents are fictional. Do not enter personal information, confidential information or employer materials. The project does not claim affiliation, endorsement, real client validation, production adoption or measured business outcomes.
 
-The original prototype is retained for development history; Vercel is the intended primary demonstration platform.
+The original Streamlit prototype is archived in [archive/v1/](archive/v1/). Vercel is the primary demonstration platform.

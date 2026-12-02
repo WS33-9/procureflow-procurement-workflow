@@ -1,6 +1,6 @@
 # ProcureFlow V2
 
-An independent procurement workflow orchestration prototype, using fictional data and illustrative rules. V1 (Streamlit) remains in the parent directory.
+An independent procurement workflow orchestration prototype, using fictional data and illustrative rules. V1 (Streamlit) is preserved in [archive/v1](../archive/v1/).
 
 ## Explore the demo
 Open the [Vercel production demo](https://procureflow-procurement-workflow-v2.vercel.app/). No account is needed for the browser demo.
