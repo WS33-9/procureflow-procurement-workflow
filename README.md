@@ -4,7 +4,7 @@
 
 An independently developed, fictional enterprise SaaS implementation case exploring how organizations can coordinate procurement requests, collect supporting information, establish ownership, and identify work requiring attention.
 
-[Explore the V2 application](https://procureflow-procurement-workflow-v2-git-main-ws-2995.vercel.app/) · [Technical documentation](v2/README.md) · [Original implementation case](docs/01_project_brief.md)
+[Explore the V2 application](https://procureflow-procurement-workflow-v2.vercel.app/) · [Technical documentation](v2/README.md) · [Original implementation case](docs/01_project_brief.md)
 
 ## Business problem
 
