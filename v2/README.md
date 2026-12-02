@@ -3,7 +3,7 @@
 An independent procurement workflow orchestration prototype, using fictional data and illustrative rules. V1 (Streamlit) remains in the parent directory.
 
 ## Explore the demo
-Open the Vercel deployment from the repository's deployment history. No account is needed for the browser demo.
+Open the [Vercel production demo](https://procureflow-procurement-workflow-v2.vercel.app/). No account is needed for the browser demo.
 1. Load sample workspace.
 2. In Client portal, submit a fictional services request with estimated value CAD 45,000 and sensitive information selected.
 3. Inspect generated requirements; record fictional evidence references.
